@@ -4,7 +4,7 @@ Aside from the first transitional state, different types of media will skip or r
 
 The full workflow is...
 
-| insert disc    | `udev` dispatch     | [ripping](https://github.com/KlfJoat/media-archive/wiki/Status:-Ripping) | done            | ripped           | conditions met      | LQtranscoding    | done            | pause            | enter metadata | metadata      | click done     | entered          | conditions met      | HQtranscoding    | done            | transcoded |
+| insert disc    | `systemd` activate  | [ripping](https://github.com/KlfJoat/media-archive/wiki/Status:-Ripping) | done            | ripped           | conditions met      | LQtranscoding    | done            | pause            | enter metadata | metadata      | click done     | entered          | conditions met      | HQtranscoding    | done            | transcoded |
 | ------------- | ------------------- | ---------------- | --------------- | ---------------- | ------------------- | ---------------- | --------------- | ---------------- | -------------- | ------------- | -------------- | ---------------- | ------------------- | ---------------- | --------------- | ---------- |
 | manual action | conditional trigger | automatic action | natural trigger | in-between state | conditional trigger | automatic action | natural trigger | in-between state | manual trigger | manual action | manual trigger | in-between state | conditional trigger | automatic action | natural trigger | end state  |
 
